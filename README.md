@@ -5,7 +5,7 @@ Instruction Set Architecture (ISA), a two-pass assembler with forward-reference 
 5-stage in-order pipeline with RAW hazard detection and branch flush, a direct-mapped L1 cache
 simulation, and a web-based step-through debugger.
 
-[![CI](https://github.com/RajMandaliya/cpu16/actions/workflows/ci.yml/badge.svg)](https://github.com/RajMandaliya/cpu16/actions)
+[![CI](https://github.com/Dhrumit26/cpu16/actions/workflows/ci.yml/badge.svg)](https://github.com/Dhrumit26/cpu16/actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.75+-orange.svg)](https://www.rust-lang.org)
 [![Tests](https://img.shields.io/badge/tests-49%20passing-brightgreen.svg)](tests/)
@@ -208,7 +208,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ### Build
 
 ```bash
-git clone https://github.com/RajMandaliya/cpu16
+git clone https://github.com/Dhrumit26/cpu16
 cd cpu16
 cargo build --release
 ```

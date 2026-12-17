@@ -117,6 +117,6 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
-[Unreleased]: https://github.com/RajMandaliya/cpu16/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/RajMandaliya/cpu16/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/RajMandaliya/cpu16/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Dhrumit26/cpu16/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/Dhrumit26/cpu16/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/Dhrumit26/cpu16/releases/tag/v0.1.0
